@@ -1,0 +1,16 @@
+---
+layout: layouts/base.njk
+---
+<article class="container">
+  <header class="article-header">
+    <div class="article-category">{{ category }}</div>
+    <h1 class="article-title">{{ title }}</h1>
+    <div class="article-meta">
+      {{ date | postDate }} &nbsp;•&nbsp; Written by {{ author or "The Editors" }}
+    </div>
+  </header>
+
+  <div class="article-body">
+    {{ content | safe }}
+  </div>
+</article>

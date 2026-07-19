@@ -1,0 +1,60 @@
+---
+layout: layouts/base.njk
+title: Vegan Diplomat | Journal of Plant-Based Food Systems & Policy
+---
+<section class="hero">
+  <div class="container">
+    <div class="hero-subtitle">Research • Dialogue • Education</div>
+    <h1 class="hero-title">The Vegan Diplomat</h1>
+    <p class="hero-description">
+      An intellectual forum investigating the science, ethics, and international policy of plant-based dietary shifts and cellular agriculture.
+    </p>
+  </div>
+</section>
+
+<div class="container main-layout">
+  <section class="content-area">
+    <h2 class="section-title">Latest Publications & Interviews</h2>
+    <div class="posts-list">
+      {%- for post in collections.posts | reverse -%}
+        <article class="post-entry">
+          <div class="post-meta">
+            {{ post.data.category }} &nbsp;•&nbsp; {{ post.date | postDate }}
+          </div>
+          <h3 class="post-title">
+            <a href="{{ post.url }}">{{ post.data.title }}</a>
+          </h3>
+          <p class="post-excerpt">{{ post.data.description }}</p>
+        </article>
+      {%- else -%}
+        <p>No publications found.</p>
+      {%- endfor -%}
+    </div>
+  </section>
+
+  <aside class="sidebar">
+    <div class="sidebar-widget">
+      <h3>Educational Programs</h3>
+      <ul class="sidebar-list">
+        <li>
+          <div class="sidebar-item-title"><a href="/about/#colloquium">Food Systems & Diplomacy Colloquium</a></div>
+          <div class="sidebar-item-meta">Autumn 2026 Seminar Series</div>
+        </li>
+        <li>
+          <div class="sidebar-item-title"><a href="/about/#cellular-ag">Cellular Agriculture Policy Frameworks</a></div>
+          <div class="sidebar-item-meta">Professional Certificate Course</div>
+        </li>
+      </ul>
+    </div>
+
+    <div class="sidebar-widget">
+      <h3>Expert Forum</h3>
+      <p style="font-size: 0.95rem; color: var(--text-secondary); margin-bottom: 1rem; line-height: 1.5;">
+        Join our community of researchers, policy makers, and students discussing sustainable dietary transitions.
+      </p>
+      <a href="/about/#forum" style="font-family: var(--font-sans); font-size: 0.85rem; font-weight: 600; text-decoration: underline;">
+        Forum Information →
+      </a>
+    </div>
+  </aside>
+</div>

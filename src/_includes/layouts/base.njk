@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{% if title %}{{ title }} | Vegan Diplomat{% else %}Vegan Diplomat | Premium Plant-Based Gastronomy & Travel Journal{% endif %}</title>
+  <meta name="description" content="{{ description or 'A premium culinary and travel journal exploring refined plant-based dining and gastronomy around the globe.' }}">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header>
+    <div class="container nav-container">
+      <a href="/" class="logo">
+        Vegan Diplomat<span class="logo-dot"></span>
+      </a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="/" class="{% if page.url == '/' %}active{% endif %}">Journal</a></li>
+          <li><a href="/about/" class="{% if page.url == '/about/' %}active{% endif %}">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    {{ content | safe }}
+  </main>
+
+  <footer>
+    <div class="container footer-content">
+      <div class="footer-logo">
+        Vegan Diplomat<span class="logo-dot"></span>
+      </div>
+      <ul class="footer-links">
+        <li><a href="/">Journal</a></li>
+        <li><a href="/about/">About</a></li>
+      </ul>
+      <div class="copyright">
+        &copy; 2026 Vegan Diplomat. Journal of Plant-Based Food Systems, Biotechnology, &amp; Policy. All rights reserved.
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
